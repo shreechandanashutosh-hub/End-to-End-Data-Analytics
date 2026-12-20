@@ -34,3 +34,8 @@ Skills Demonstrated
 - Data Cleaning
 - Data Transformation
 - SQL Data Anal
+
+
+## Power BI Dashboard
+
+![Power BI Dashboard](POWER%20BI/Dashboard.png)
